@@ -16,11 +16,11 @@ This repository contains the implementation of a fragile watermarking approach f
 
 ### Key Features
 
-✅ Detects naive quantization attacks (75% AccTri drop)  
-✅ Robust against sophisticated knowledge distillation attacks (470% confidence increase)  
-✅ Sensitive to pruning attacks (detection at 10% compression)  
-✅ Black-box verification (API-only access)  
-✅ Multi-layer defense system
+Detects naive quantization attacks (75% AccTri drop)  
+Robust against sophisticated knowledge distillation attacks (470% confidence increase)  
+Sensitive to pruning attacks (detection at 10% compression)  
+Black-box verification (API-only access)  
+Multi-layer defense system
 
 ## Table of Contents
 
@@ -261,42 +261,8 @@ batch_size = 32  # Default: 64
 python scripts/train_classifier.py --dataset CIFAR10 --epochs 200
 ```
 
-## Citation
 
-If you use this code in your research, please cite:
 
-```bibtex
-@article{awadallah2025fragile,
-  title={Fragile Watermarking for Neural Network Authentication in Outsourced Inference},
-  author={Awadallah, Sara and others},
-  journal={arXiv preprint},
-  year={2025}
-}
-```
-
-## Related Work
-
-This implementation builds upon:
-
-- **Fragile Watermarking**: [Original Paper](https://arxiv.org/abs/...)
-- **Qimera (NeurIPS 2021)**: Data-free quantization with boundary samples
-- **Knowledge Distillation**: Hinton et al., 2015
-
-## License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## Contact
-
-**Sara Awadallah**  
-Mohamed bin Zayed University of Artificial Intelligence (MBZUAI)  
-GitHub: [@saraawadho](https://github.com/saraawadho)
-
-## Acknowledgments
-
-- MBZUAI for computational resources
-- PyTorch team for the deep learning framework
-- CIFAR-10 dataset creators
 
 ---
 
